@@ -491,12 +491,7 @@ app.get("/api/pending-analysis/:analysisId", (req, res) => {
     analysis
   });
 });
-// ---------- Demo Wallet ----------
-const demoWallet = {
-  totalPoints: 0,
-  itemsDeposited: 0,
-  history: []
-};
+
 
 // ---------- Confirm Deposit ----------
 app.post("/api/confirm-deposit", (req, res) => {
