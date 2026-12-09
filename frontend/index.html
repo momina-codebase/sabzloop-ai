@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SabzLoop | Recycle. Earn. Repeat.</title>
+  <meta name="description" content="SabzLoop turns everyday recyclables into rewards in Pakistan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="#home" class="logo"><span class="logo-mark" aria-hidden="true">&#9851;</span>SabzLoop</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#recyclables">Recyclables</a></li>
+          <li><a href="#rewards">Rewards</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="btn btn-ghost" data-toast="Login is a demo button. Accounts come in a later stage.">Login</button>
+          <a href="#scanner" class="btn btn-primary">Get Started</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="tagline">Recycle. Earn. Repeat.</p>
+          <h1>Waste Isn't the End. It's a New Beginning.</h1>
+          <p class="lead">Turn your everyday recyclables into rewards. Make every bottle, can and piece of paper count.</p>
+          <div class="btn-row">
+            <a href="#scanner" class="btn btn-primary btn-lg">Start Recycling</a>
+            <a href="#how" class="btn btn-outline btn-lg">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="loop-art"><span>&#9851;</span></div>
+          <div class="float-card">
+            <strong>+25 points</strong>
+            <span>for 5 plastic bottles</span>
+            <small>Demo example</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT STATS -->
+    <section class="stats" aria-label="Impact statistics">
+      <div class="container">
+        <ul class="stat-grid">
+          <li><strong data-count="128450">0</strong><span>Items Recycled</span></li>
+          <li><strong data-count="9320">0</strong><span>Active Users</span></li>
+          <li><strong data-count="2140000">0</strong><span>Reward Points Earned</span></li>
+        </ul>
+        <p class="demo-note">Demo statistics for illustration only. These are not real figures.</p>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section">
+      <div class="container">
+        <h2 class="section-title">How SabzLoop works</h2>
+        <p class="section-sub">Four simple steps from your bin to your reward.</p>
+        <ol class="steps">
+          <li><span class="step-icon">&#128247;</span><h3>1. Upload an item</h3><p>Take a photo of a recyclable item and upload it.</p></li>
+          <li><span class="step-icon">&#129302;</span><h3>2. AI identifies it</h3><p>Our AI finds the material and how to recycle it.</p></li>
+          <li><span class="step-icon">&#11088;</span><h3>3. Earn points</h3><p>Every correctly recycled item adds to your points.</p></li>
+          <li><span class="step-icon">&#127873;</span><h3>4. Redeem rewards</h3><p>Swap your points for food, drinks and shopping deals.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- RECYCLABLES -->
+    <section id="recyclables" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">What you can recycle</h2>
+        <p class="section-sub">Start with these four common materials.</p>
+        <div class="card-grid">
+          <article class="card material m-plastic"><div class="material-top"><span class="emoji">&#129380;</span><span class="rec-badge">&#9851;</span></div><h3>Plastic bottles</h3><p>Water and drink bottles. Empty, rinse and crush them.</p></article>
+          <article class="card material m-metal"><div class="material-top"><span class="emoji">&#129363;</span><span class="rec-badge">&#9851;</span></div><h3>Aluminium cans</h3><p>Soft drink and juice cans are endlessly recyclable.</p></article>
+          <article class="card material m-glass"><div class="material-top"><span class="emoji">&#127870;</span><span class="rec-badge">&#9851;</span></div><h3>Glass bottles</h3><p>Rinse and remove caps. Keep them whole and unbroken.</p></article>
+          <article class="card material m-paper"><div class="material-top"><span class="emoji">&#128230;</span><span class="rec-badge">&#9851;</span></div><h3>Paper and cardboard</h3><p>Keep it dry and clean. Flatten boxes to save space.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCANNER -->
+    <section id="scanner" class="section">
+      <div class="container scanner">
+        <div class="scanner-intro">
+          <h2 class="section-title">Scan your item</h2>
+          <p class="section-sub">Upload a photo and see how SabzLoop will identify it.</p>
+         <p class="demo-banner">Results are AI estimates from your photo. They do not prove an item was physically recycled, and points are estimates until reward rules and physical verification are built. Your photo is sent to Google Gemini for analysis.</p>
+        </div>
+
+        <div class="scanner-panel">
+          <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Upload a photo of a recyclable item">
+            <div id="dropPrompt">
+              <span class="drop-icon">&#128228;</span>
+              <p><strong>Drag and drop a photo here</strong></p>
+              <p class="muted">JPG, PNG or WEBP, up to 5 MB</p>
+              <button type="button" class="btn btn-outline" id="browseBtn">Browse files</button>
+            </div>
+            <div id="previewBox" class="preview-box" hidden>
+              <img id="previewImg" alt="Preview of the selected item" />
+            </div>
+            <input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp" hidden />
+          </div>
+          <p class="field-error" id="uploadError" role="alert" hidden></p>
+<p class="field-error" id="analyzeError" role="alert" hidden></p>
+<div class="loader" id="loader" role="status" hidden><span class="spinner"></span> Gemini is analyzing your photo...</div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="analyzeBtn" disabled>Analyze Item</button>
+            <button type="button" class="btn btn-ghost" id="removeBtn" hidden>Remove or change image</button>
+          </div>
+
+          <div class="result" id="result" hidden aria-live="polite">
+            <span class="badge-demo">AI estimate</span>
+            <dl>
+              <div><dt>Detected item</dt><dd id="resItem"></dd></div>
+              <div><dt>Material</dt><dd id="resMaterial"></dd></div>
+              <div><dt>Recyclable</dt><dd id="resRecyclable"></dd></div>
+              <div><dt>Estimated points</dt><dd id="resPoints"></dd></div>
+            </dl>
+            <p class="tip"><strong>Tip:</strong> <span id="resTip"></span></p>
+<p class="disclaimer">AI estimate from a photo. Not proof of physical recycling. Points follow SabzLoop's fixed prototype rules.</p>
+<div class="deposit-box">
+  <button type="button" class="btn btn-primary" id="depositBtn" hidden>Confirm Deposit</button>
+  <p class="disclaimer">Prototype: this simulates a recycling machine. No physical deposit is detected or verified.</p>
+</div>
+<p class="deposit-success" id="depositSuccess" role="status" hidden></p>
+<p class="field-error" id="depositError" role="alert" hidden></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REWARDS -->
+    <section id="rewards" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Rewards you can redeem</h2>
+        <p class="section-sub">Sample rewards and point costs. Redeeming is demo only for now.</p>
+        <div class="card-grid">
+          <article class="card reward"><span class="emoji">&#127828;</span><h3>Free burger</h3><p class="cost">500 points</p><button class="btn btn-primary" data-reward="Free burger">Redeem</button></article>
+          <article class="card reward"><span class="emoji">&#129380;</span><h3>Cold drink</h3><p class="cost">150 points</p><button class="btn btn-primary" data-reward="Cold drink">Redeem</button></article>
+          <article class="card reward"><span class="emoji">&#128717;</span><h3>Shopping discount</h3><p class="cost">300 points</p><button class="btn btn-primary" data-reward="Shopping discount">Redeem</button></article>
+          <article class="card reward"><span class="emoji">&#127915;</span><h3>Shopping voucher</h3><p class="cost">1,000 points</p><button class="btn btn-primary" data-reward="Shopping voucher">Redeem</button></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DASHBOARD PREVIEW -->
+    <!-- <section id="dashboard" class="section">
+      <div class="container">
+        <h2 class="section-title">Your dashboard</h2>
+        <p class="section-sub">Preview only. This uses sample data, not a real account.</p>
+        <div class="dash">
+          <div class="dash-stats">
+            <div class="dash-card"><span>Total points</span><strong>420</strong></div>
+            <div class="dash-card"><span>Items recycled</span><strong>37</strong></div>
+          </div>
+          <div class="dash-card dash-progress">
+            <span>Progress to Free burger (500 points)</span>
+            <div class="bar" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100"><div style="width:84%"></div></div>
+            <small>80 points to go</small>
+          </div>
+          <div class="dash-card dash-activity">
+            <span>Recent activity</span>
+            <ul>
+              <li>Plastic bottle <b>+5</b></li>
+              <li>Aluminium can <b>+8</b></li>
+              <li>Cardboard box <b>+10</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section> -->
+<!-- WALLET AND DEPOSIT HISTORY -->
+    <section id="dashboard" class="section">
+      <div class="container">
+        <h2 class="section-title">Your wallet</h2>
+        <p class="section-sub">Prototype wallet for one demo user. Points come from simulated deposits and are saved on the server.</p>
+        <div class="dash">
+          <div class="dash-stats">
+            <div class="dash-card"><span>Total points</span><strong id="walletPoints">0</strong></div>
+            <div class="dash-card"><span>Items deposited</span><strong id="walletItems">0</strong></div>
+          </div>
+          <div class="dash-card dash-progress">
+            <span id="progressLabel">Progress to your next reward</span>
+            <div class="bar" id="progressBar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><div id="progressFill" style="width:0%"></div></div>
+            <small id="progressNote"></small>
+          </div>
+          <div class="dash-card history">
+            <span>Deposit history</span>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Item</th><th>Material</th><th>Points earned</th><th>Date</th></tr></thead>
+                <tbody id="historyBody"></tbody>
+              </table>
+            </div>
+            <p class="muted" id="historyEmpty">No deposits yet. Scan an item and confirm a deposit to see it here.</p>
+            <p class="field-error" id="historyError" role="alert" hidden></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ABOUT -->
+    <section id="about" class="section section-alt">
+      <div class="container about">
+        <h2 class="section-title">About SabzLoop</h2>
+        <p>"Sabz" means green in Urdu. Our mission is to make recycling rewarding and easy to start across Pakistan. We believe small daily habits, rewarded fairly, can add up to cleaner streets and communities.</p>
+        <p>SabzLoop is a hackathon prototype. Some features on this page are demonstrations and are labelled as such.</p>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta">
+      <div class="container">
+        <h2>Ready to Make a Difference?</h2>
+        <a href="#scanner" class="btn btn-light btn-lg">Start Recycling</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo logo-light"><span class="logo-mark" aria-hidden="true">&#9851;</span>SabzLoop</a>
+        <p>Recycle. Earn. Repeat.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#recyclables">Recyclables</a></li>
+        <li><a href="#rewards">Rewards</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div>
+        <p>Contact: hello@example.com (placeholder)</p>
+        <p class="social">Facebook &middot; Instagram &middot; X (placeholders)</p>
+      </div>
+    </div>
+    <p class="copyright container">&copy; 2026 SabzLoop. Hackathon prototype.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="script.js"></script>
+</body>
+</html>
